@@ -6,7 +6,7 @@ Javadoc: https://siroshun09.github.io/Event4J/com/github/siroshun09/event4j/bus/
 
 `EventBus#newEventBus` または `new SimpleEventBus()` でインスタンスを作成できます。
 
-どちらの方法も同じ動作をします。
+どちらの方法も同じ動作をします (ただし `EventBus#newEventBus` の返り値はインターフェース)。
 
 ## 各メソッドの詳細
 
@@ -36,6 +36,6 @@ HandlerList についての Wiki はこちら: TODO
 
 HandlerList の取得およびそのリスナーの呼び出し順は `イベントのクラス -> イベントクラスの直接のスーパークラス -> その直接のスーパークラス -> ... -> Event` です。
 
-例) `Event` を拡張した `SampleEvent` とそれをさらに拡張した `SampleEvent2` が存在し、`EventBus#callEvent(new SampleEvent2())` が呼び出された場合、`SampleEvent2` -> `SampleEvent` -> `Event` の順でその HandlerList にイベントが渡される。
+例) `Event` を拡張した `SampleEvent` と、それをさらに拡張した `SampleEvent2` が存在し、`EventBus#callEvent(new SampleEvent2())` が呼び出された場合、`SampleEvent2` -> `SampleEvent` -> `Event` の順でその HandlerList にイベントが渡される。
 
 また、リスナーが処理している間に例外が発生した場合でも、 `Listener#handleException(T extends Event, Throwable)` を呼び出し、そのまま処理を続行します。
