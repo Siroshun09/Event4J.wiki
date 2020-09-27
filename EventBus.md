@@ -10,7 +10,7 @@ Javadoc: https://siroshun09.github.io/Event4J/com/github/siroshun09/event4j/bus/
 
 ## 各メソッドの詳細
 
-### `EventBus#getHandlerList(Class<T extends Event>)`
+### EventBus#getHandlerList(Class<T extends Event>)
 
 イベントクラスの HandlerList を取得します。
 
@@ -18,7 +18,7 @@ HandlerList は、EventBus インスタンス内で1つのイベントクラス�
 
 HandlerList についての Wiki はこちら: TODO
 
-### `EventBus#unsubscribeAll(Key)`
+### EventBus#unsubscribeAll(Key)
 
 指定した Key で登録したリスナーをすべて解除します。
 
@@ -26,7 +26,7 @@ HandlerList についての Wiki はこちら: TODO
 
 なお、Key の実装についてはこちらを参照してください。(TODO)
 
-### `EventBus#callEvent(Event)`
+### EventBus#callEvent(Event)
 
 イベントを発火します。
 
